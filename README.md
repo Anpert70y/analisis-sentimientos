@@ -1,6 +1,7 @@
 # Analizador de Sentimientos en la Nube (NLP)
 
 **Estudiante:** Alex Eduardo Molina Garcia - 202410130195 
+
 **Asignatura:** Computación en la Nube — Ing. Asalia Zavala
 
 ## Descripción
