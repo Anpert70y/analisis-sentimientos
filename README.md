@@ -7,7 +7,7 @@
 Servicio web de Procesamiento de Lenguaje Natural que clasifica reseñas de clientes en **Positivo**, **Negativo** o **Neutral** junto con el porcentaje de confianza del modelo, utilizando un pipeline de `TfidfVectorizer` y `LogisticRegression`.
 
 ## Enlaces del Proyecto
-* **Aplicación en Streamlit:** [Enlace a tu app](https://anasentimientosalexmolina.streamlit.app/)
+* **Aplicación en Streamlit:** [Enlace a la app](https://anasentimientosalexmolina.streamlit.app/)
 * **Dataset en Kaggle:** [Amazon Fine Food Reviews](https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews)
 
 ## Evidencia de Pruebas
